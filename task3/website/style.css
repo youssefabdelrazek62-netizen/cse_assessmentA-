@@ -1,0 +1,24 @@
+body {
+    font-family: Arial;
+}
+
+.heading {
+    font-size: 30px;
+    color: darkblue;
+    text-align: center;
+}
+
+.text {
+    font-size: 18px;
+    color: black;
+    text-align: center;
+}
+
+#about {
+    background-color: lightgray;
+    padding: 10px;
+}
+
+#skills {
+    text-align: center;
+}
